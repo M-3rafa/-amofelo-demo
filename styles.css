@@ -13,3 +13,35 @@
 @media(max-width:360px){.no-photo{height:125px}}
 .toast{visibility:hidden;opacity:0}.toast.show{visibility:visible;opacity:1}.hero em:after{content:none}
 @media(min-width:1051px){.category-list{flex-wrap:wrap;overflow:visible;gap:8px}.category{padding-inline:14px}}
+
+/* WhatsApp order checkout */
+.whatsapp{background:#117849;color:#fff}
+.whatsapp:hover{background:#0c633b}
+.whatsapp:focus-visible{outline-color:#117849}
+.header-order{white-space:nowrap}
+.checkout-form{display:grid;gap:8px;padding:18px 16px 12px;border-radius:14px;border:1px solid var(--line);background:var(--white)}
+.checkout-form h3{font-size:18px;margin:0 0 2px}
+.checkout-form label{font-size:14px;font-weight:700}
+.required-mark{color:var(--red)}
+.checkout-form textarea{display:block;width:100%;min-width:0;resize:vertical;border:1px solid #c9bcae;border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink);font:400 16px/1.8 Felo,Arial,sans-serif;outline-offset:3px}
+.checkout-form textarea:focus{outline:2px solid #117849;border-color:#117849}
+.checkout-form textarea::placeholder{color:#82786d}
+.checkout-form .checkout-submit{min-height:56px;margin-top:6px}
+.checkout-hint{font-size:12px;line-height:1.8;margin:2px 0 0}
+.browse-menu{width:100%;margin-top:14px}
+.mobile-cart-bar{display:none}
+.mobile-cart-bar[hidden]{display:none!important}
+@media(max-width:760px){
+  .header-order{padding:8px 12px;font-size:12px;min-height:40px}
+  .contact-phones .whatsapp{justify-content:center}
+  .mobile-cart-bar:not([hidden]){position:fixed;z-index:12;bottom:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--white);border-top:1px solid var(--line);box-shadow:0 -5px 30px #20130d13;padding:10px 16px max(10px,env(safe-area-inset-bottom))}
+  .mobile-cart-summary{display:flex;flex-direction:column;line-height:1.55;min-width:0}
+  .mobile-cart-summary span{color:var(--muted);font-size:12px}
+  .mobile-cart-summary strong{color:var(--red);font-size:17px;white-space:nowrap}
+  .mobile-cart-bar .btn{min-height:48px;flex:1;max-width:220px}
+  body.has-cart{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  body.has-cart .toast{bottom:calc(93px + env(safe-area-inset-bottom))}
+  .checkout-form{padding:13px 12px 10px}
+  .checkout-form .checkout-submit{font-size:15px}
+}
+@media(max-width:360px){.header-order{font-size:11px;padding:7px 9px}.header-actions{gap:7px}.brand{gap:6px}}
