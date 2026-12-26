@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#B52638">
+  <meta name="description" content="منيو عمو فيلو في الرحمانية. كريب، بطاطس سوري، مكرونة، حواوشي وحلويات.">
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="stylesheet" href="styles.css">
+  <title>عمو فيلو | ملوك السوري</title>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="عمو فيلو - الصفحة الرئيسية">
+        <img src="assets/logo.webp" alt="لوجو عمو فيلو" width="55" height="58">
+        <span><b>عمو فيلو</b><small dir="ltr">3MO FELO</small></span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="#top" class="nav-link active">الرئيسية</a>
+        <a href="#menu" class="nav-link">المنيو</a>
+        <a href="#sweet" class="nav-link">الحلو</a>
+        <a href="#contact" class="nav-link">تواصل معانا</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-trigger" id="cart-open" aria-label="فتح سلة الطلب">
+          <span class="bag-icon" aria-hidden="true"></span><span class="cart-count" id="cart-count">0</span>
+        </button>
+        <a href="tel:01153178897" class="btn primary small header-phone">اتصل بينا <span aria-hidden="true">↖</span></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="hero-kicker"><span></span> من الرحمانية، بكل حب</div>
+        <h1>جوعان؟<br> عند <em>عمو فيلو</em><br> هتلاقي مزاجك.</h1>
+        <p>من السوري المقرمش للكريب المحشي والمكرونة، كل لقمة معمولة عشان تظبط يومك.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn primary">اختار أكلك <span aria-hidden="true">←</span></a>
+          <button class="btn outline" id="full-menu-open">المنيو الأصلي</button>
+        </div>
+        <div class="hero-location"><span class="location-dot">⌖</span> الرحمانية · شارع الشط · أعلى الكورنيش</div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/crepe.webp" alt="كريب عمو فيلو المحشي بالفراخ والجبنة" fetchpriority="high">
+        <div class="hero-stamp">ملوك<br><strong>السوري</strong><span>✦</span></div>
+        <div class="hero-photo-caption"><span>صُنع بكل حب</span><b dir="ltr">#3MOFELO</b></div>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true">
+      <div>كريب <span>✦</span> بطاطس سوري <span>✦</span> مكرونة <span>✦</span> حواوشي <span>✦</span> صُنع بكل حب <span>✦</span> وافل <span>✦</span> فريسكا <span>✦</span> كريب</div>
+    </div>
+    <section id="menu" class="container menu-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">منيو عمو فيلو</p><h2>نفسك في إيه النهارده؟</h2></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="menu-search" placeholder="دور على أكلك المفضل" aria-label="ابحث في المنيو"></label>
+      </div>
+      <div class="category-list" id="categories" aria-label="أقسام المنيو"></div>
+      <p id="results-status" class="sr-only" aria-live="polite"></p>
+      <div class="menu-grid" id="products"></div>
+      <div class="menu-note">الأسعار من المنيو المرفق وقد تتغير. الصور للتوضيح حسب القسم، والأسعار والتوفر النهائي بالتأكيد مع المطعم.</div>
+    </section>
+    <section class="sweet-section" id="sweet">
+      <div class="container sweet-inner">
+        <div class="sweet-copy"><p class="eyebrow">سيب مكان للحلو</p><h2>الحلو عندنا<br> حكاية تانية.</h2><p>وافل، فريسكا وكريب حلو... ختام يليق بأكلتك.</p><button class="btn cream" id="sweet-menu">شوف الحلو <span aria-hidden="true">←</span></button></div>
+        <img class="sweet-pic" src="assets/waffle.webp" alt="وافل عمو فيلو" loading="lazy">
+        <img class="sweet-pic second" src="assets/freska.webp" alt="فريسكا عمو فيلو" loading="lazy">
+      </div>
+    </section>
+    <section class="container contact-section" id="contact">
+      <div class="contact-text"><p class="eyebrow">مستنيينك تنورنا</p><h2>اطلب من عمو فيلو.</h2><p>الرحمانية، شارع الشط، بجوار كافيه أبو إسكندر، أعلى الكورنيش.</p></div>
+      <div class="contact-phones">
+        <a href="tel:01153178897" class="btn primary"><span>اتصل للطلب</span><strong dir="ltr">01153178897</strong></a>
+        <a href="tel:01110944686" class="btn outline"><span>رقم تاني</span><strong dir="ltr">01110944686</strong></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top"><img src="assets/logo.webp" alt="عمو فيلو" width="48" height="52"><span><b>عمو فيلو</b><small dir="ltr">SINCE 2022</small></span></a>
+      <p>صُنع بكل حب · عمو فيلو</p>
+      <p class="demo-label">نسخة تجريبية للعرض، لا تستقبل طلبات أونلاين.</p>
+    </div>
+  </footer>
+  <dialog id="menu-dialog" class="modal full-menu" aria-labelledby="menu-title">
+    <div class="modal-header"><h2 id="menu-title">المنيو الأصلي</h2><button class="close" data-close="menu-dialog" aria-label="إغلاق">×</button></div>
+    <img src="assets/menu.webp" alt="صورة المنيو الأصلي وعليه الأصناف والأسعار وأرقام التواصل" loading="lazy">
+    <a class="btn outline" href="assets/menu.webp" target="_blank" rel="noopener">فتح الصورة بالحجم الكامل ↖</a>
+  </dialog>
+  <dialog id="product-dialog" class="modal product-dialog" aria-labelledby="product-title">
+    <div class="modal-header"><h2 id="product-title"></h2><button class="close" data-close="product-dialog" aria-label="إغلاق">×</button></div>
+    <div id="product-options"></div>
+  </dialog>
+  <dialog id="cart-dialog" class="modal cart-dialog" aria-labelledby="cart-title">
+    <div class="modal-header"><h2 id="cart-title">سلة طلبك</h2><button class="close" data-close="cart-dialog" aria-label="إغلاق">×</button></div>
+    <div id="cart-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
